@@ -3,6 +3,18 @@
     <channel>
         <title>wdrop</title>
         <item>
+            <title>wdrop 1.3.11</title>
+            <pubDate>Fri, 04 Dec 2026 13:56:13 +0800</pubDate>
+            <sparkle:version>24</sparkle:version>
+            <sparkle:shortVersionString>1.3.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description xml:lang="zh-Hans"><![CDATA[<h3>修复</h3>
+<ul><li>从「设置」切回「内容管理」时，切换滑块不再卡顿</li></ul>]]></description>
+            <description xml:lang="en"><![CDATA[<h3>Fixed</h3>
+<ul><li>The switcher slider no longer stutters when returning to Content from Settings</li></ul>]]></description>
+            <enclosure url="https://github.com/yepyeel/wdrop-updates/releases/download/v1.3.11-build.24/wdrop-1.3.11.dmg" length="13297879" type="application/octet-stream" sparkle:edSignature="JNLRgXD8i0fEOXwMXI13fmGABfYfsF0dMlTSnlHRbfHIj40nHZ1HmXZC2eg8BovYxdqTWnHb2A3CWaQU58XIBg=="/>
+        </item>
+        <item>
             <title>wdrop 1.3.10</title>
             <pubDate>Mon, 30 Nov 2026 13:29:19 +0800</pubDate>
             <sparkle:version>23</sparkle:version>
@@ -33,18 +45,6 @@
 <h3>Fixed</h3>
 <ul><li>Plain text paste and search no longer miss text copied with attachments or images</li></ul>]]></description>
             <enclosure url="https://github.com/yepyeel/wdrop-updates/releases/download/v1.3.9-build.22/wdrop-1.3.9.dmg" length="13268646" type="application/octet-stream" sparkle:edSignature="O9KwLJr4cnHCyMSRZ/nD4pgC3/SW4LVWTD3L3dnuB3Ty5wWkQ2ezUWTjwjWWpl5WWBsddD4cuUR1MheV2iiaBQ=="/>
-        </item>
-        <item>
-            <title>wdrop 1.3.8</title>
-            <pubDate>Wed, 25 Nov 2026 12:59:34 +0800</pubDate>
-            <sparkle:version>21</sparkle:version>
-            <sparkle:shortVersionString>1.3.8</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description xml:lang="zh-Hans"><![CDATA[<h3>改进</h3>
-<ul><li>改进底部栏多选条样式，快捷键提示和悬停反馈更清晰</li></ul>]]></description>
-            <description xml:lang="en"><![CDATA[<h3>Changed</h3>
-<ul><li>Refined the Sheet multi-select bar with cleaner shortcuts and hover highlights</li></ul>]]></description>
-            <enclosure url="https://github.com/yepyeel/wdrop-updates/releases/download/v1.3.8-build.21/wdrop-1.3.8.dmg" length="13090252" type="application/octet-stream" sparkle:edSignature="mLUR0hitFgo5DZhuhT1zYvLywwy1iP/9dtNx9Rv7JQrCcisSlKOejG/ePTsWho7B8HcwoXOMmtspsHYZpIZdBA=="/>
         </item>
     </channel>
 </rss>
